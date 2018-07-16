@@ -24,3 +24,14 @@
 | [B15](http://chess-results.com/tnr234242.aspx?lan=1)    | [B15](http://chess-results.com/tnr234325.aspx?lan=1)       | [B15](http://chess-results.com/tnr234244.aspx?lan=1)    | [B15](http://chess-results.com/tnr234326.aspx?lan=1)       |
 | [B18](http://chess-results.com/tnr234345.aspx?lan=1)    | [B18](http://chess-results.com/tnr234240.aspx?lan=1)       | [B18](http://chess-results.com/tnr234344.aspx?lan=1)    | [B18](http://chess-results.com/tnr234239.aspx?lan=1)       |
 
+---
+# 2015
+
+| Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
+|:-------:|:-----------:|:-------:|:-----------:|
+| [B12](http://chess-results.com/tnr176799.aspx?lan=1)    | [B12](http://chess-results.com/tnr176800.aspx?lan=1&turdet=YES)    | [B12](http://chess-results.com/tnr176797.aspx?lan=1)    | [B12](http://chess-results.com/tnr176798.aspx?lan=1)      |
+| [B15](http://chess-results.com/tnr176801.aspx?lan=1)    | [B15](http://chess-results.com/tnr176802.aspx?lan=1)       | [B15](http://chess-results.com/tnr176809.aspx?lan=1)    | [B15](http://chess-results.com/tnr176810.aspx?lan=1)       |
+| [B18](http://chess-results.com/tnr176805.aspx?lan=1)    | [B18](http://chess-results.com/tnr176807.aspx?lan=1)       | [B18](http://chess-results.com/tnr176804.aspx?lan=1)    | [B18](http://chess-results.com/tnr176806.aspx?lan=1)       |
+
+
+<!---  -->
