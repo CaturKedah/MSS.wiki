@@ -33,5 +33,13 @@
 | [B15](http://chess-results.com/tnr176801.aspx?lan=1)    | [B15](http://chess-results.com/tnr176802.aspx?lan=1)       | [B15](http://chess-results.com/tnr176809.aspx?lan=1)    | [B15](http://chess-results.com/tnr176810.aspx?lan=1)       |
 | [B18](http://chess-results.com/tnr176805.aspx?lan=1)    | [B18](http://chess-results.com/tnr176807.aspx?lan=1)       | [B18](http://chess-results.com/tnr176804.aspx?lan=1)    | [B18](http://chess-results.com/tnr176806.aspx?lan=1)       |
 
+---
+# 2014
+
+| Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
+|:-------:|:-----------:|:-------:|:-----------:|
+| [B12](http://chess-results.com/tnr128721.aspx?lan=1)    | [B12](http://chess-results.com/tnr128720.aspx?lan=1)    | [B12](http://chess-results.com/tnr128707.aspx?lan=1)    | [B12](http://chess-results.com/tnr128705.aspx?lan=1)      |
+| [B15](http://chess-results.com/tnr128719.aspx?lan=1)    | [B15](http://chess-results.com/tnr128718.aspx?lan=1)       | [B15](http://chess-results.com/tnr128709.aspx?lan=1)    | [B15](http://chess-results.com/tnr128706.aspx?lan=1)       |
+| [B18](http://chess-results.com/tnr128717.aspx?lan=1)    | [B18](http://chess-results.com/tnr128715.aspx?lan=1)       | [B18](http://chess-results.com/tnr128704.aspx?lan=1)    | [B18](http://chess-results.com/tnr128710.aspx?lan=1)       |
 
 <!---  -->
