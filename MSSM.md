@@ -1,7 +1,7 @@
 # 2018
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
-|------- |-----------|------- |-----------|
+|:-------:|:-----------:|:-------:|:-----------:|
 | B12    | B12       | B12    | B12       |
 | B15    | B15       | B15    | B15       |
 | B18    | B18       | B18    | B18       |
@@ -10,7 +10,7 @@
 # 2017
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
-|------- |-----------|------- |-----------|
+|:-------:|:-----------:|:-------:|:-----------:|
 | [B12](http://chess-results.com/tnr295507.aspx?lan=1)    | [B12](http://chess-results.com/tnr295514.aspx?lan=1)       | [B12](http://chess-results.com/tnr295504.aspx?lan=1)    | [B12](http://chess-results.com/tnr295512.aspx?lan=1)       |
 | [B15](http://chess-results.com/tnr295506.aspx?lan=1)    | [B15](http://chess-results.com/tnr295515.aspx?lan=1)       | [B15](http://chess-results.com/tnr295508.aspx?lan=1)    | [B15](http://chess-results.com/tnr295513.aspx?lan=1)       |
 | [B18](http://chess-results.com/tnr295859.aspx?lan=1)    | [B18](http://chess-results.com/tnr295850.aspx?lan=1)       | [B18](http://chess-results.com/tnr295509.aspx?lan=1)    | [B18](http://chess-results.com/tnr295511.aspx?lan=1)       |
@@ -19,7 +19,7 @@
 # 2016
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
-|------- |-----------|------- |-----------|
+|:-------:|:-----------:|:-------:|:-----------:|
 | [B12](http://chess-results.com/tnr234233.aspx?lan=1)    | [B12](http://chess-results.com/tnr234328.aspx?lan=1)       | [B12](http://chess-results.com/tnr234234.aspx?lan=1)    | [B12](http://chess-results.com/tnr234327.aspx?lan=10)      |
 | [B15](http://chess-results.com/tnr234242.aspx?lan=1)    | [B15](http://chess-results.com/tnr234325.aspx?lan=1)       | [B15](http://chess-results.com/tnr234244.aspx?lan=1)    | [B15](http://chess-results.com/tnr234326.aspx?lan=1)       |
 | [B18](http://chess-results.com/tnr234345.aspx?lan=1)    | [B18](http://chess-results.com/tnr234240.aspx?lan=1)       | [B18](http://chess-results.com/tnr234344.aspx?lan=1)    | [B18](http://chess-results.com/tnr234239.aspx?lan=1)       |
