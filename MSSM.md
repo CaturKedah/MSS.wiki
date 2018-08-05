@@ -4,7 +4,7 @@
 |:-------:|:-----------:|:-------:|:-----------:|
 | [B12](http://chess-results.com/tnr370036.aspx?lan=1)    | [B12](http://chess-results.com/tnr370047.aspx?lan=1)       | [B12](http://chess-results.com/tnr370037.aspx?lan=1)    | [B12](http://chess-results.com/tnr370049.aspx?lan=1)       |
 | [B15](http://chess-results.com/tnr370034.aspx?lan=1)    | [B15](http://chess-results.com/tnr370048.aspx?lan=1)       | [B15](http://chess-results.com/tnr370035.aspx?lan=1)    | [B15](http://chess-results.com/tnr370046.aspx?lan=1)       |
-| [B18](http://chess-results.com/tnr370033.aspx?lan=1)    | [B18](http://chess-results.com/tnr370045.aspx?lan=1)       | [B18](http://chess-results.com/tnr370032.aspx?lan=1)    | [B18](http://chess-results.com/tnr370044.aspx?lan=1)       |
+| [B18](http://chess-results.com/tnr370033.aspx?lan=1)    | [B18](http://chess-results.com/tnr370109.aspx?lan=1)       | [B18](http://chess-results.com/tnr370032.aspx?lan=1)    | [B18](http://chess-results.com/tnr370106.aspx?lan=1)       |
 
 ---
 # 2017 `(Pahang)`
