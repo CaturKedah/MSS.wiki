@@ -1,4 +1,4 @@
-# 2018
+# 2018 `(Terengganu)`
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
 |:-------:|:-----------:|:-------:|:-----------:|
@@ -7,7 +7,7 @@
 | [B18](http://chess-results.com/tnr370033.aspx?lan=1)    | [B18](http://chess-results.com/tnr370045.aspx?lan=1)       | [B18](http://chess-results.com/tnr370032.aspx?lan=1)    | [B18](http://chess-results.com/tnr370044.aspx?lan=1)       |
 
 ---
-# 2017
+# 2017 `(Pahang)`
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
 |:-------:|:-----------:|:-------:|:-----------:|
@@ -16,7 +16,7 @@
 | [B18](http://chess-results.com/tnr295859.aspx?lan=1&art=1&rd=6)    | [B18](http://chess-results.com/tnr295850.aspx?lan=1&art=1&rd=6)       | [B18](http://chess-results.com/tnr295509.aspx?lan=1&art=0&rd=6)    | [B18](http://chess-results.com/tnr295511.aspx?lan=1&art=0&rd=6)       |
 
 ---
-# 2016
+# 2016 `(Kelantan)`
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
 |:-------:|:-----------:|:-------:|:-----------:|
@@ -25,7 +25,7 @@
 | [B18](http://chess-results.com/tnr234345.aspx?lan=1&art=1&rd=6)    | [B18](http://chess-results.com/tnr234240.aspx?lan=1&art=1&rd=6)       | [B18](http://chess-results.com/tnr234344.aspx?lan=1&art=0&rd=6)    | [B18](http://chess-results.com/tnr234239.aspx?lan=1&art=0&rd=6)       |
 
 ---
-# 2015
+# 2015 `(Pulau Pinang)`
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
 |:-------:|:-----------:|:-------:|:-----------:|
@@ -34,7 +34,7 @@
 | [B18](http://chess-results.com/tnr176805.aspx?lan=1&art=1&rd=6)    | [B18](http://chess-results.com/tnr176807.aspx?lan=1&art=1&rd=6)       | [B18](http://chess-results.com/tnr176804.aspx?lan=1&art=0&rd=6)    | [B18](http://chess-results.com/tnr176806.aspx?lan=1&art=0&rd=6)       |
 
 ---
-# 2014
+# 2014 `(Sarawak)`
 
 | Individu Lelaki | Individu Perempuan | Berpasukan Lelaki | Berpasukan Perempuan |
 |:-------:|:-----------:|:-------:|:-----------:|
